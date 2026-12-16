@@ -1,0 +1,21 @@
+# Node and React
+node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java and Maven
+backend/target/
+*.class
+
+# Logs
+*.log
+
+# IDE and operating system
+.idea/
+.DS_Store
+Thumbs.db
