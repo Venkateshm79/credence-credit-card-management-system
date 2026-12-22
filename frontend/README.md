@@ -1,16 +1,45 @@
-# React + Vite
+﻿# CREDENCE – Credit Card Management & Transaction Processing System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CREDENCE is a frontend prototype for managing credit cards and viewing transaction activity. The current interface provides a branded sign-in experience and a placeholder registration page.
 
-Currently, two official plugins are available:
+## Technology stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 and JavaScript
+- Vite
+- React Router DOM
+- Lucide React
+- Plain CSS
 
-## React Compiler
+## Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install Node.js and npm. Use a current Node.js release compatible with the installed Vite version.
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+From the `frontend` directory, install the project dependencies:
+
+```sh
+npm install
+```
+
+## Development server
+
+```sh
+npm run dev
+```
+
+## Lint
+
+```sh
+npm run lint
+```
+
+## Production build
+
+```sh
+npm run build
+```
+
+## Current implementation status
+
+The login and registration screens are frontend demonstrations. Authentication, password recovery, and support are not connected to a backend. The login form does not send or save credentials. The card graphic is illustrative and is not a real payment card.

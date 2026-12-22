@@ -46,7 +46,7 @@ function LoginPage() {
             </div>
             <div className="chip" aria-hidden="true"><i /><i /><i /><i /></div>
             <div className="credit-card__number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 4829</div>
-            <div className="credit-card__bottom"><span>EVERYDAY SIGNATURE</span><span>VISA</span></div>
+            <div className="credit-card__bottom"><span>ILLUSTRATIVE ONLY</span><span>DEMO CARD</span></div>
             <div className="card-sheen" />
           </div>
           <div className="card-note"><span className="card-note__icon"><Check size={14} /></span><span><b>All in one place</b><small>Your cards, at a glance</small></span></div>
@@ -75,7 +75,7 @@ function LoginPage() {
             </div>
 
             <div className="field-group">
-              <div className="field-label-row"><label htmlFor="password">Password</label><a href="mailto:support@credence.example?subject=Password%20help">Forgot password?</a></div>
+              <div className="field-label-row"><label htmlFor="password">Password</label><span>Forgot password? Coming soon</span></div>
               <div className="input-wrap">
                 <LockKeyhole size={18} aria-hidden="true" />
                 <input id="password" name="password" type={passwordVisible ? 'text' : 'password'} autoComplete="current-password" placeholder="Enter your password" required />
@@ -93,7 +93,7 @@ function LoginPage() {
 
           <p className="register-prompt">New to Credence? <Link to="/register">Create an account <ArrowRight size={14} /></Link></p>
         </div>
-        <footer className="form-footer"><span>© 2026 Credence Financial</span><a href="mailto:support@credence.example">Need help?</a></footer>
+        <footer className="form-footer"><span>© 2026 Credence Financial</span><span>Support information coming soon</span></footer>
       </section>
     </main>
   )
